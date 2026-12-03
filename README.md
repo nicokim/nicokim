@@ -1,32 +1,42 @@
 <p align="center">
-  <img src="https://github.com/nicokim/nicokim/raw/master/hello_dog.gif" width="200px">
+  <img src="nico.svg#play" width="190" alt="Nico, the chibi version of Nicolas, waving hello">
 </p>
 
-## 🧐 - About
-- **Forward Deployed Engineer** at MODO, the first one in the company. I take AI agents out of the demo stage and into the daily work of real teams.
-- Background in **backend engineering** (Python, Go, Node.js), which is what lets me connect agents to the messy reality of existing systems.
-- I care about evals and adoption, not just demos: an agent is done when people trust it enough to use it.
-- On the side I build voice AI: speech recognition, TTS and voice cloning running locally.
+<h3 align="center">Hi, I'm Nicolas</h3>
 
-## 👷 - Currently working on
-- **Forward Deployed Engineer** at MODO 📱: agentizing internal areas, starting with Legal (court orders and consumer-protection claims).
-- Agentic pipelines with **LangGraph**, human-in-the-loop review from a back-office UI, and evaluation frameworks to prove they work.
+<p align="center">
+  Forward Deployed Engineer at MODO · 7 years in software<br>
+  <a href="https://nicolas.kim"><b>nicolas.kim</b></a> ·
+  <a href="https://nicolas.kim/es">en español</a> ·
+  <a href="https://www.linkedin.com/in/nico-kim/">LinkedIn</a>
+</p>
 
-## 🌍 - Open Source Projects
-- **[PyAudioCast](https://github.com/nicokim/PyAudioCast)**: Cross-platform audio output library for Python, powered by Rust/CPAL. Stream audio to any device, including virtual sinks.
-- **[indextts2-inference](https://github.com/nicokim/indextts2-inference)**: Minimal pip package for IndexTTS2 inference. Wraps the official IndexTTS2 repo, stripped down to only what's needed for inference.
+I take AI agents out of the demo stage and into the daily work of real teams: learning how an area actually operates, finding where automation makes a difference, and building systems people trust enough to use.
 
-## ⚡ - Technologies & Tools
-- **AI & Agents:** LangGraph, LangChain, RAG, evals, human-in-the-loop, MCP
-- **Voice AI:** TTS, voice cloning, speech recognition (IndexTTS2, Seed-VC, Qwen-ASR)
-- **Languages:** Python, Go, TypeScript / Node.js, SQL
-- **Data:** PostgreSQL (vector search), Snowflake
-- **Cloud & DevOps:** AWS, Google Cloud, Docker, Kubernetes
+## Now
 
-## 📖 - Learning
-- Advancing my AI foundations through **DeepLearning.AI** (certified in Linear Algebra for Machine Learning and Data Science).
-- **Rust**, through projects like PyAudioCast.
+- **First Forward Deployed Engineer at [MODO](https://modo.com.ar).** In Legal I shipped agents for court orders and consumer-protection claims that cut each case from hours of manual work to under five minutes. About 80 % of the lawyers use them.
+- **Master's in Artificial Intelligence** at UNIR, in progress.
 
-## 📫 - Contact Me
-- **Name:** Nicolas Kim
-- **LinkedIn:** [nico-kim](https://www.linkedin.com/in/nico-kim/)
+## Open source
+
+Rust cores for Python:
+
+- **[bostie](https://github.com/nicokim/bostie)**: a Discord library built around reliable voice, with DAVE end-to-end encryption, voice receive and recording. Docs at [bostie.dev](https://bostie.dev).
+- **[PyAudioCast](https://github.com/nicokim/PyAudioCast)**: cross-platform audio output powered by Rust and CPAL. Streams to any device, virtual sinks included.
+
+Inference on PyPI, trimmed to what inference needs:
+
+- **[indextts25-inference](https://github.com/nicokim/indextts25-inference)**: IndexTTS-2.5 with zero-shot voice cloning, emotion and speed control, and streaming that yields each audio chunk with its text.
+- **[indextts2-inference](https://github.com/nicokim/indextts2-inference)**: the official IndexTTS2 repo, stripped down to inference.
+- **[omnivoice-tts-inference](https://github.com/nicokim/omnivoice-tts-inference)**: the massively multilingual OmniVoice TTS, with voice design and sentence streaming.
+- **[exllamav3-inference](https://github.com/nicokim/exllamav3-inference)**: ExLlamaV3 with a minimal prefill-decode loop, fused CUDA kernels and an optional FP8 KV cache.
+
+More on [nicolas.kim](https://nicolas.kim): a BIM app in Rust that people and AI agents edit together, a real-time voice agent, and a live store for a shop in Buenos Aires.
+
+## Stack
+
+- **AI and agents:** LangGraph · LangChain · MCP · evals · human-in-the-loop · embeddings
+- **Backend:** Python · Node.js · TypeScript · Go · PostgreSQL · REST APIs
+- **Cloud and delivery:** AWS · Google Cloud · Docker · Kubernetes · CI/CD
+- **Systems and inference:** Rust · PyO3 · CUDA · PyTorch · WebAssembly
